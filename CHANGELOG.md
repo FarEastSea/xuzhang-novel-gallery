@@ -1,5 +1,14 @@
 # 版本记录
 
+## 0.8.13
+
+对齐 Biz Novel Studio 0.8.13（包含 0.8.12 ~ 0.8.13 更新）。
+
+- 同步对齐 Biz Novel Studio 0.8.13 版本、作品列表与章节读取契约（支持原稿修订工作区 `/novels/:id/revision` 跳转、导演 V2 阶段审稿与故事星图工作流作品）。
+- 适配新增状态与叙事视角枚举映射（`projectStatus` 增加 `rework` / `blocked`，叙事视角增加 `mixed` 混合视角）。
+- 新增 GitHub Actions 自动发布工作流（`.github/workflows/auto-release.yml`）：推送 `main` 检测到 `VERSION` 更新且尚未发布时，自动校验构建、推送多架构 GHCR 镜像、创建 `v<VERSION>` 标签并发布 GitHub Release。
+
+
 ## 0.8.11
 
 对齐 Biz Novel Studio 0.8.11。

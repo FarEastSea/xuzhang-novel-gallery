@@ -107,6 +107,8 @@ export function projectStatusLabel(status: string): string {
     in_progress: "连载中",
     completed: "已完结",
     paused: "已暂停",
+    rework: "返工调整",
+    blocked: "已阻塞",
   };
   return labels[status] || status || "草稿阶段";
 }

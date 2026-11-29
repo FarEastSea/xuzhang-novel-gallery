@@ -1,6 +1,19 @@
 # 叙章 XUZHANG
 
+[![Version](https://img.shields.io/badge/Version-0.8.13-0f172a?style=flat-square)](CHANGELOG.md)
+[![Biz Novel Studio](https://img.shields.io/badge/Biz_Novel_Studio-0.8.13-b45309?style=flat-square)](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant)
+[![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=flat-square)](LICENSE)
+[![CI](https://github.com/FarEastSea/xuzhang-novel-gallery/actions/workflows/ci.yml/badge.svg)](https://github.com/FarEastSea/xuzhang-novel-gallery/actions/workflows/ci.yml)
+[![Auto Release](https://github.com/FarEastSea/xuzhang-novel-gallery/actions/workflows/auto-release.yml/badge.svg)](https://github.com/FarEastSea/xuzhang-novel-gallery/actions/workflows/auto-release.yml)
+
 与 Biz Novel Studio 联动的 AI 小说作品馆。支持作品陈列、作品档案、沉浸阅读、Web 配置和用户管理。
+
+![Node.js 24](https://img.shields.io/badge/Node.js-24.x-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![TypeScript 5.7](https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Vite 6](https://img.shields.io/badge/Vite-6-646cff?style=flat-square&logo=vite&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-node:sqlite-003b57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-AMD64%20%2F%20ARM64-2496ed?style=flat-square&logo=docker&logoColor=white)
 
 ## 权限与配置
 
@@ -18,19 +31,19 @@
 
 ## 版本规则
 
-当前版本为 **0.8.11**，对齐 Biz Novel Studio **0.8.11**。
+当前版本为 **0.8.13**，对齐 Biz Novel Studio **0.8.13**。
 
-- 创作台版本不变时，独立更新依次为 `0.8.11.1`、`0.8.11.2`。
-- 对齐创作台新版本时，重置为对应三段版本，例如 `0.8.12`。
+- 创作台版本不变时，独立更新依次为 `0.8.13.1`、`0.8.13.2`。
+- 对齐创作台新版本时，重置为对应三段版本，例如 `0.8.14`。
 - `VERSION` 是公开版本的唯一来源；Git 标签、镜像标签和健康接口保持一致。
 
 ```sh
-npm run version:set -- 0.8.11
+npm run version:set -- 0.8.13
 npm run version:next
 npm run version:check
 ```
 
-npm 元数据使用合法 SemVer：例如公开版本 `0.8.11.2` 对应内部包版本 `0.8.11+revision.2`。公开版本始终保留第四段编号。
+npm 元数据使用合法 SemVer：例如公开版本 `0.8.13.2` 对应内部包版本 `0.8.13+revision.2`。公开版本始终保留第四段编号。
 
 ## 本地开发与检查
 
@@ -43,7 +56,7 @@ npm run build
 npm run check:release
 ```
 
-生产交付采用 Docker Compose，提供 AMD64 和 ARM64 镜像。GitHub Actions 检查代码、构建和容器启动，并按版本标签发布镜像。
+生产交付采用 Docker Compose，提供 AMD64 和 ARM64 镜像。GitHub Actions 检查代码、构建和容器启动；向 `main` 推送版本更新时自动校验、构建镜像、创建 `v<VERSION>` 标签并发布 GitHub Release 与多架构镜像，同时也支持手动推送标签发布。
 
 ## 开源许可与社区
 

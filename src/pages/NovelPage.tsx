@@ -45,6 +45,7 @@ import { SectionHeading } from "../components/SectionHeading";
 const POV_LABELS: Record<string, string> = {
   third_person: "第三人称",
   first_person: "第一人称",
+  mixed: "混合视角",
   multi_pov: "多视角",
 };
 
